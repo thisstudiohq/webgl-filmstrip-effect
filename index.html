@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="shortcut icon" href="/shared/favicon.ico" type="image/x-icon" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="/src/scss/index.scss" />
+    <meta name="author" content="Ibrahim Raimi" />
+    <script>
+      document.documentElement.className = "js";
+    </script>
+    <title>LAB/13 — WebGL Filmstrip Effect</title>
+  </head>
+  <body class="loading">
+    <nav class="nav" aria-label="Site navigation">
+      <div class="nav__group">
+        <div class="nav__name" nav-anim>
+          Ibrahim <br />
+          Raimi
+        </div>
+
+        <div class="nav__desc" nav-anim>
+          LAB/13 — WebGL Filmstrip Effect
+          <br />
+          <a
+            href="https://github.com/thisstudiohq/webgl-filmstrip-effect
+            class="link link--metis"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            GitHub
+          </a>
+        </div>
+      </div>
+    </nav>
+
+    <main
+      class="filmstrip"
+      id="filmstrip-stage"
+      tabindex="0"
+      aria-label="Interactive WebGL filmstrip gallery. Scroll, drag, or use left and right arrow keys to move along the strip."
+    >
+      <p
+        class="filmstrip__status"
+        id="filmstrip-status"
+        role="status"
+        aria-live="polite"
+        hidden
+      ></p>
+    </main>
+
+    <script type="module" src="/src/js/index.js"></script>
+  </body>
+</html>
